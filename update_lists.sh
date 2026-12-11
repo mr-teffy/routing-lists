@@ -198,3 +198,7 @@ build_list "YouTube.lst" \
 build_list "Google_Meet.lst" \
     "" \
     "https://raw.githubusercontent.com/itdoginfo/allow-domains/refs/heads/main/Subnets/IPv4/google_meet.lst"
+
+build_list "Gemini.lst" \
+    "" \
+    ""

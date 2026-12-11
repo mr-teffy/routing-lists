@@ -1,0 +1,16 @@
+#Lists are compiled from https://github.com/itdoginfo/allow-domains
+#User added
+gemini.google
+gemini.google.com
+waa-pa.clients6.google.com
+signaler-pa.clients6.google.com
+accounts.google.com
+ogs.google.com
+ai.studio
+generativeai.google
+notebooklm.google
+notebook.google
+robinfrontend-pa.googleapis.com
+geminiweb-pa.clients6.google.com
+antigravity.google
+antigravity.google.com
