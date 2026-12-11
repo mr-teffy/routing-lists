@@ -135,10 +135,6 @@ build_list "Russia-outside.lst" \
     "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Russia/outside-raw.lst" \
     ""
 
-build_list "Ukraine.lst" \
-    "" \
-    ""
-
 build_list "Anime.lst" \
     "https://raw.githubusercontent.com/itdoginfo/allow-domains/refs/heads/main/Categories/anime.lst" \
     ""
@@ -200,5 +196,9 @@ build_list "Google_Meet.lst" \
     "https://raw.githubusercontent.com/itdoginfo/allow-domains/refs/heads/main/Subnets/IPv4/google_meet.lst"
 
 build_list "Gemini.lst" \
+    "" \
+    ""
+
+build_list "Spotify.lst" \
     "" \
     ""
